@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meow Year 😼</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<canvas id="fireworks"></canvas>
+
+<audio id="bgMusic" loop src="music.mp3"></audio>
+<audio id="meow" src="meow.mp3"></audio>
+<audio id="angry" src="angry.mp3"></audio>
+
+<div class="card">
+    <h1>🐱 MEOW YEAR 2026 🐱</h1>
+
+    <p id="text">
+        Hello <b id="friend"></b> 😼 <br>
+        Tap the cat 5 times if you dare.
+    </p>
+
+    <img src="cat.png" id="cat" onclick="tapCat()">
+
+    <p id="counter">Taps: 0 / 5</p>
+
+    <!-- THANK YOU PAGE -->
+    <div id="final" class="hidden">
+        <h2>💖 YOU SURVIVED 💖</h2>
+
+        <p id="roast"></p>
+
+        <!-- TEXT BOX APPEARS HERE -->
+        <textarea id="aboutMe" placeholder="😼 Say something about me..
+(Description,roast, compliment, or chaos)"></textarea>
+
+        <button id="saveBtn" onclick="saveText()">SAVE ✍️</button>
+
+        <div id="userTextBox" class="hidden">
+            <h3>📝 What you said about me:</h3>
+            <p id="userText"></p>
+        </div>
+
+        <p class="thanks">
+            Thanks for being part of my chaos 💫  
+            Let’s ruin 2026 together 🥳
+        </p>
+
+        <a id="whatsapp" target="_blank">📲 Share this Cat on WhatsApp</a>
+        <button id="newLinkBtn">🔗 Share to Your Friend</button>
+
+<p id="roomInfo"></p>
+
+<h3 style="margin-top:10px;">📜 Messages in this Room</h3>
+<div id="messages"></div>
+
+
+        <p class="from">— Jai Surya & Cat Boss 🐾</p>
+    </div>
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
